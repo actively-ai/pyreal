@@ -78,7 +78,7 @@ pydata-sphinx-theme = ">=0.10.1"
 
 # Tutorial dependencies
 [tool.poetry.group.tutorial.dependencies]
-lightgbm = "4.1.0"
+lightgbm = "4.7.0"
 
 
 [tool.black]
